@@ -1,0 +1,3 @@
+echo "node version: $(node -v)"
+
+npm run precommit-checks
